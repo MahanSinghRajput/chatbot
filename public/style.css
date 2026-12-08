@@ -141,3 +141,15 @@ button:disabled {
     font-size: 11px;
     margin-top: 12px;
 }
+
+.message img {
+    display: block;
+    height: auto;
+    object-fit: contain;
+    margin-top: 8px;
+}
+
+.message.bot:has(img) {
+    max-width: 90%;
+    padding: 10px;
+}
